@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gifly – Find &amp; Share GIFs</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+
+<header><div class="w top">
+  <a class="brand" href="#home" aria-label="Gifly home">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0b0b1e"/><rect x="10" y="10" width="14" height="44" rx="3" fill="#00ff99"/><rect x="26" y="10" width="14" height="22" rx="3" fill="#00ccff"/><rect x="26" y="36" width="14" height="18" rx="3" fill="#ff5ca8"/><rect x="42" y="10" width="12" height="44" rx="3" fill="#ffd23f"/></svg>
+    <span class="logo">gif<b>ly</b></span>
+  </a>
+  <nav class="links" id="nav">
+    <a href="#home" data-p="home">Home</a><a href="#explore" data-p="explore">Explore</a><a href="#favorites" data-p="favorites">Favorites <span class="cnt" id="navCnt" hidden></span></a><a href="#about" data-p="about">About</a><a href="#contact" data-p="contact">Contact</a>
+  </nav>
+  <button class="burger" id="bg" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</div></header>
+
+<main>
+<!-- HOME -->
+<div class="page" id="p-home">
+  <section class="hero"><div class="in w">
+    <span class="pill">🎞️ SEARCH · REACT · SHARE</span>
+    <h1>Say it with a <em>GIF</em></h1>
+    <p>Find the perfect reaction for every mood, from celebrations and movie moments to everyday laughs.</p>
+    <form class="sbox" id="hForm" autocomplete="off"><input id="hq" placeholder="Search GIFs, e.g. happy, popcorn, dance" aria-label="Search GIFs"><button class="btn" type="submit">Search</button></form>
+    <div class="trend" id="hTrend"></div>
+  </div></section>
+  <div class="w">
+    <h2 class="sec">Browse categories</h2>
+    <div class="cats" id="cats"></div>
+    <div class="sech"><h2 class="sec">🔥 Trending now</h2><a class="link" href="#explore" data-q="">See all →</a></div>
+    <div class="mason" id="hGrid"></div>
+    <section class="promo"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&h=600&q=70" alt="Cinema seats ready for a movie" loading="lazy" data-e="🎬"><div><span class="tag">MOVIE NIGHT</span><h2>Good movie moments, one tap away</h2><p>Search movie reactions, popcorn, plot twists and standing ovations for your next watch party chat.</p><a class="btn" href="#explore" data-q="movie">Find movie GIFs</a></div></section>
+  </div>
+</div>
+
+<!-- EXPLORE -->
+<div class="page" id="p-explore"><div class="w">
+  <div class="phead" style="background-image:url('https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1400&q=70')"><h1>Explore</h1></div>
+  <div class="sticky">
+    <form class="sbox" id="eForm" autocomplete="off"><div class="sw"><input id="eq" placeholder="Search for GIFs" aria-label="Search GIFs" aria-autocomplete="list"><div class="sug" id="sug" hidden></div></div><select id="rate" aria-label="Content rating"><option value="g">Everyone (G)</option><option value="pg">PG</option><option value="pg-13">PG-13</option></select><button class="btn" type="submit">Search</button></form>
+  </div>
+  <details class="conn" id="conn"><summary>🔌 Connect GIPHY for real GIFs</summary><p>This app shows built-in animated <b>demo reactions</b> until you add a free GIPHY API key from developers.giphy.com. Your key is stored only in this browser.</p><div class="krow"><input id="key" type="password" placeholder="Paste your GIPHY API key" autocomplete="off" aria-label="GIPHY API key"><button class="btn sm" id="keySave" type="button">Save key</button><button class="btn out sm" id="keyClear" type="button">Remove</button></div></details>
+  <div class="rbar"><b id="rTitle"></b><span class="badge" id="mode"></span></div>
+  <div class="mason" id="grid"></div>
+  <div class="status" id="status" role="status"></div>
+  <div style="text-align:center;margin:14px 0"><button class="btn out" id="more" hidden>Load more</button></div>
+</div></div>
+
+<!-- FAVORITES -->
+<div class="page" id="p-favorites"><div class="w">
+  <div class="phead" style="background-image:url('https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=1400&q=70')"><h1>My Favorites</h1></div>
+  <div class="mason" id="fGrid"></div><div class="empty" id="fEmpty" hidden>No favorites yet.<br>Tap the ♡ on any GIF to save it here.<br><br><a class="btn" href="#explore" data-q="">Explore GIFs</a></div>
+</div></div>
+
+<!-- ABOUT -->
+<div class="page" id="p-about"><div class="w">
+  <div class="phead" style="background-image:url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1400&q=70')"><h1>About Gifly</h1></div>
+  <div class="two"><div><h2>Words are good. GIFs are better.</h2><p>Gifly makes finding the perfect reaction quick and fun. Search by feeling, browse by category and save your favourites for later.</p><p>Connect a free GIPHY API key to search millions of GIFs, or explore the built-in animated demo reactions.</p><a class="btn" href="#explore" data-q="">Start exploring</a></div>
+  <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&h=675&q=70" alt="Friends celebrating" loading="lazy" data-e="🎉"></div>
+  <h2 class="sec">Made for sharing</h2>
+  <div class="trio"><div><img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=600&h=420&q=70" alt="Messaging on a phone" loading="lazy" data-e="📱"><h3>Chat-ready</h3><p>Copy a link and drop it into any conversation.</p></div><div><img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=600&h=420&q=70" alt="Fox" loading="lazy" data-e="🦊"><h3>All the moods</h3><p>Animals, celebrations, sports, movies and more.</p></div><div><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=600&h=420&q=70" alt="Safe browsing" loading="lazy" data-e="🛡️"><h3>Family-friendly</h3><p>Content rating filter set to Everyone by default.</p></div></div>
+</div></div>
+
+<!-- CONTACT -->
+<div class="page" id="p-contact"><div class="w">
+  <div class="phead" style="background-image:url('https://images.unsplash.com/photo-1534536281715-e28d76689b4d?auto=format&fit=crop&w=1400&q=70')"><h1>Contact us</h1></div>
+  <div class="cgrid"><img class="cimg" src="https://images.unsplash.com/photo-1556745757-8d76bdb6984b?auto=format&fit=crop&w=900&h=675&q=70" alt="Friendly support" loading="lazy" data-e="💬">
+    <div class="card2"><h3>Say hello</h3><input class="f" id="cn" placeholder="Your name"><textarea class="f" id="ct" rows="4" placeholder="How can we help?"></textarea><button class="btn" id="cs">Send email</button><p class="sub">Or write to <a href="mailto:hello@gifly.example">hello@gifly.example</a></p></div></div>
+</div></div>
+</main>
+
+<footer><div class="w">
+  <div class="fg">
+    <div><a class="brand" href="#home"><span class="logo">gif<b>ly</b></span></a><p>Find and share the perfect GIF.</p></div>
+    <div><h4>Explore</h4><a href="#explore" data-q="">Trending</a><a href="#explore" data-q="movie">Movies</a><a href="#favorites">Favorites</a></div>
+    <div><h4>Company</h4><a href="#about">About</a><a href="#contact">Contact</a></div>
+    <div><h4>Get in touch</h4><a href="mailto:hello@gifly.example">hello@gifly.example</a></div>
+  </div>
+  <div class="copy">© <span id="yr"></span> Gifly. Independent demo; not affiliated with GIPHY. When connected, GIFs are provided by the GIPHY API (“Powered by GIPHY”).</div>
+</div></footer>
+
+<div class="modal" id="dm" hidden><div class="mbox" role="dialog" aria-modal="true" aria-label="GIF details"><button class="x" id="dx" aria-label="Close">×</button>
+  <div class="view" id="dView"></div>
+  <div class="mi"><h3 id="dTitle"></h3><div class="tg" id="dTags"></div>
+    <div class="acts"><button class="btn" id="dCopy">🔗 Copy link</button><button class="btn out" id="dShare">↗ Share</button><a class="btn out" id="dOpen" target="_blank" rel="noopener" hidden>Open original</a><button class="btn out" id="dFav">♡ Favorite</button></div></div></div></div>
+<div class="toast" id="toast" hidden></div>
+<script src="script.js"></script>
+</body>
+</html>
